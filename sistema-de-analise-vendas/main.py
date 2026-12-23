@@ -18,5 +18,3 @@ for i, linha in dados.iterrows():
     venda = Venda(produto, categoria, quantidade, preco_unitario, regiao)
     lista_de_vendas.append(venda)
 
-lista_de_vendas[0].exibir_informacoes()
-lista_de_vendas[1].aplicar_desconto(10)
